@@ -71,3 +71,46 @@
     #caption {
       visibility: hidden;
     }
+    #error {
+      visibility: hidden;
+      color: coral;
+    }
+    
+@media (max-width: 768px) {
+  .age-display {
+      font-family: 'DotGothic16', monospace;
+      color: #ffffff;
+      font-size: 35px;
+      letter-spacing: 3px;
+      line-height: 1;
+      font-variant-numeric: tabular-nums;
+      user-select: none;
+    }
+  
+  #date {
+      background-color: #eee;
+      border: none;
+      padding: 1rem;
+      font-size: 1rem;
+      width: 10em;
+      border-radius: 999px;      
+      box-shadow: 0 0.4rem #dfd9d9;
+      cursor: pointer;
+    }
+
+  #action {
+      background-color: rgb(209, 20, 20);
+      border: none;
+      padding: 1rem;
+      font-size: 1rem;
+      width: 10em;
+      border-radius: 999px;
+      color: #eee;
+      box-shadow: 0 0.4rem #dfd9d9;
+      cursor: pointer;
+    }
+  
+  #caption {
+      font-size: small;
+    }
+}
