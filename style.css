@@ -3,6 +3,7 @@
       margin: 0;
       padding: 0;
       font-family: Didot, serif;
+      text-align: center;
     }
 
 
@@ -92,7 +93,7 @@
   .age-display {
       font-family: 'DotGothic16', monospace;
       color: #ffffff;
-      font-size: 35px;
+      font-size: 30px;
       letter-spacing: 3px;
       line-height: 1;
       font-variant-numeric: tabular-nums;
