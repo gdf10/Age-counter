@@ -77,6 +77,17 @@
     }
     
 @media (max-width: 768px) {
+  .pill-container {
+      background-color: #0b0b0c;
+      padding: 36px 50px 56px;
+      border-radius: 999px;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      margin-bottom: 120px;
+    }
+
   .age-display {
       font-family: 'DotGothic16', monospace;
       color: #ffffff;
